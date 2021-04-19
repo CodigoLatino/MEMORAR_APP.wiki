@@ -1,0 +1,1 @@
+Aquí se irán colocando las decisiones sobre la planificación del proyecto.
